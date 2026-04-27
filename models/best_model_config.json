@@ -1,0 +1,12 @@
+{
+  "global_dim": 26,
+  "hidden_dim": 128,
+  "lstm_num_layers": 1,
+  "bidirectional": true,
+  "dropout": 0.3,
+  "sequence_level": "bar",
+  "pooling_method": "attention",
+  "max_seq_len": 1024,
+  "prediction_mode": "binary_multitask",
+  "binary_aux_loss_weight": 0.25
+}
